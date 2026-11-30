@@ -1,13 +1,30 @@
-# build output
+# Build output
 /bin/
 /dist/
 
-# local data and recordings
+# Local data and telemetry recordings
 /data/
 *.tlrec
 
-# EA spec files are copyrighted; keep them locally, do not commit
-/spec/
-
-# secrets
+# Local environment and secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_ed25519
+id_ed25519.pub
+id_rsa
+id_rsa.pub
+
+# Local backups, databases, logs, and certificates
+/backups/
+*.dump
+*.sql.gz
+*.log
+*.crt
+
+# EA specification files are copyrighted; keep them locally, do not commit
+/spec/
